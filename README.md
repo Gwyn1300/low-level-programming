@@ -32,9 +32,9 @@
 
 [6.Типовые уязвимости и меры защиты](Lectures/6.Vulnerabilities)
 
-[7.Микроархитектура современных ЦП](Lectures/7.Microarchitecture)
+[7.Прерывания и исключения. Режимы работы ЦП](Lectures/7.IO_and_execution_modes)
 
-[8.Прерывания и исключения. Режимы работы ЦП](Lectures/8.IO_and_execution_modes)
+[8.Микроархитектура современных ЦП](Lectures/8.Microarchitecture)
 
 [9.Отладка и виртуализация](Lectures/9.Debugging_and_VM)
 

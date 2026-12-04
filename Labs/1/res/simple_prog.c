@@ -1,7 +1,5 @@
 #include <stdio.h>
 
-//char arr[1000];
-
 int main(){
     int N;
     printf("Введите степень N (порядок матрицы будет 2^N): ");

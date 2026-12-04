@@ -11,7 +11,7 @@ main:
     sub rsp, 4; N
 
     PRINT_STRING "Enter N: "
-    GET_DEC 4, [rbp - 4]    ; Считываем 4-байтовое число прямо в стек по адресу N
+    GET_DEC 4, [rbp - 4]    ; 
     NEWLINE
     
  
@@ -162,11 +162,14 @@ loop_print_end:
  loop_end:
     PRINT_STRING "Programm end"
     NEWLINE 
-    PRINT_DEC 4, [rbp - 4]  ; Выведет N (3)
+    PRINT_STRING "N = "
+    PRINT_DEC 4, [rbp - 4]  ; Выведет N
     NEWLINE
-    PRINT_DEC 4, [rbp - 8]  ; Выведет size (8)
+    PRINT_STRING "Procedure = "
+    PRINT_DEC 4, [rbp - 8]  ; Выведет size 
     NEWLINE
-    PRINT_DEC 4, [rbp - 12] ; Выведет size_arr (64)
+    PRINT_STRING "Size array = "
+    PRINT_DEC 4, [rbp - 12] ; Выведет size_arr
     NEWLINE
     
     xor eax, eax
@@ -180,9 +183,4 @@ loop_print_end:
     pop rbp
     xor rax, rax
     ret
-    
-
-
-
-     
     
